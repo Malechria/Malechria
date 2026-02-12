@@ -11,9 +11,8 @@
 
 > Estudiante en Tecmilenio. Perfil autodidacta con capacidad para la resolución de problemas y trabajo colaborativo. Busco una posición de prácticas profesionales para aplicar mis habilidades dentro de un equipo técnico.
 
-- 🔭 Actualmente trabajando en: **Proyectos con Laravel y AWS**
+- 🌱 Aprendiendo: **Proyectos con Laravel y AWS**
 - 🌱 Aprendiendo: **Infraestructura como Código (Terraform) y Kubernetes**
-- 👯 Busco colaborar en: **Proyectos Web y Backend**
 - ⚡ Dato curioso: **Me encanta la documentación como código (Mermaid/StarUML)**
 
 ---
